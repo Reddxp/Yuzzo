@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yusuph Gaming Center</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Orbitron', sans-serif;
+}
+
+body{
+    background:#0d0d0d;
+    color:#fff;
+    background: url('gamer.jfif') no-repeat center center fixed; /* <-- Your background image */
+  background-size: cover;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 20px;
+    background:#111;
+    flex-wrap:wrap;
+}
+
+header h1{
+    color:#00ffcc;
+    font-size:1.5rem;
+}
+
+nav{
+    margin-top:10px;
+}
+
+nav a{
+    color:#ccc;
+    margin:0 10px;
+    text-decoration:none;
+    font-size:0.9rem;
+}
+
+nav a:hover{
+    color:#00ffcc;
+}
+
+/* HERO SECTION WITH CUSTOM BACKGROUND */
+.hero{
+    height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+
+    /* 🔥 PUT YOUR IMAGE HERE */
+    background:linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)), url('your-image.jpg');
+    background-size:cover;
+    background-position:center;
+}
+
+.hero h2{
+    font-size:2rem;
+    margin-bottom:10px;
+}
+
+.hero p{
+    font-size:1rem;
+    color:#ccc;
+    margin-bottom:20px;
+}
+
+.btn{
+    padding:10px 20px;
+    background:#00ffcc;
+    color:#000;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:#00cc99;
+}
+
+.features{
+    padding:40px 20px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.feature-box{
+    background:#1a1a1a;
+    padding:20px;
+    border-radius:15px;
+    text-align:center;
+}
+
+.feature-box h3{
+    margin-bottom:10px;
+    color:#00ffcc;
+}
+
+.games-preview{
+    padding:40px 20px;
+    text-align:center;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:15px;
+}
+
+.card{
+    background:#1a1a1a;
+    padding:15px;
+    border-radius:15px;
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#111;
+    margin-top:30px;
+    font-size:0.8rem;
+}
+
+/* 📱 EXTRA MOBILE OPTIMIZATION */
+@media(max-width:600px){
+    .hero h2{
+        font-size:1.5rem;
+    }
+
+    .hero p{
+        font-size:0.9rem;
+    }
+
+    .btn{
+        padding:8px 15px;
+        font-size:0.9rem;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<header>
+    <h1>YGC</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#games">Games</a>
+        <a href="https://wa.me/qr/BJQD2JASNM@CP1">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Ultimate APK Gaming Hub</h2>
+    <p>Download Premium Android Games Fast & Free</p>
+    <a href="#games" class="btn">Explore Games</a>
+</section>
+
+<section class="features">
+    <div class="feature-box">
+        <h3>⚡ Fast Downloads</h3>
+        <p>No delays. Get your games instantly.</p>
+    </div>
+    <div class="feature-box">
+        <h3>🔒 Safe Files</h3>
+        <p>All APKs tested and verified.</p>
+    </div>
+    <div class="feature-box">
+        <h3>🎮 Top Games</h3>
+        <p>Only the best trending games available.</p>
+    </div>
+</section>
+
+<section id="games" class="games-preview">
+    <h2>Popular Games</h2>
+    <div class="cards">
+        <div class="card">
+            <img src="https://via.placeholder.com/300x150">
+            <h3>Efootball</h3>
+        </div>
+        <div class="card">
+            <img src="https://via.placeholder.com/300x150">
+            <h3>Mortal Kombat</h3>
+        </div>
+        <div class="card">
+            <img src="https://via.placeholder.com/300x150">
+            <h3>Asphalt 9</h3>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Yusuph Gaming Center | Freddie Rian</p>
+</footer>
+
+</body>
+</html>
